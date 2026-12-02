@@ -5,7 +5,7 @@ services:
   web:
     image: nginx:alpine
     ports:
-      - "8080:80"
+      - "8081:80"
     labels:
       - "warden.managed=true"
       - "warden.repo=my-cs-project"
