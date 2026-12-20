@@ -16,3 +16,10 @@ services:
     labels:
       warden.managed: 'true'
       warden.repo: my-cs-project
+  cache2:
+    image: redis:alpine
+    ports:
+      - 6379:6379/tcp
+    labels:
+      warden.managed: 'true'
+      warden.repo: my-cs-project
