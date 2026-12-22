@@ -16,3 +16,11 @@ services:
     labels:
       - "warden.managed=true"
       - "warden.repo=my-cs-project"
+  cache1:
+    image: redis:alpine
+    ports:
+      - "6389:6379"
+    labels:
+      - "warden.managed=true"
+      - "warden.repo=my-cs-project"
+
