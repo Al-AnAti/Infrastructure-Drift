@@ -5,14 +5,14 @@ services:
   web:
     image: nginx:alpine
     ports:
-      - "8080:80"
+      - "8081:80"
     labels:
       - "warden.managed=true"
       - "warden.repo=my-cs-project"
-  cache:
+  store:
     image: redis:alpine
     ports:
-      - "6379:6379"
+      - "6380:6379"
     labels:
       - "warden.managed=true"
       - "warden.repo=my-cs-project"
